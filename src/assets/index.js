@@ -10,12 +10,15 @@ import cpp from "./tech-stack/cpp.png";
 import java from "./tech-stack/java.png";
 
 // Import project images
+import ModelTrainer from "./projects/ModelTrainer.png";
 import weatherpedia from "./projects/WeatherPedia.png";
 import termpw from "./projects/termpw.png";
 import payloadmaster from "./projects/payloadmaster.png";
 import mhft from "./projects/mhft.png";
 import sketcher from "./projects/sketcher.png";
 import CompileVortex from "./projects/CompileVortex.png";
+import QuizBox from "./projects/QuizBox.jpeg";
+import QuizBox1 from "./projects/QuizBox1.png";
 
 // Import tech logos
 import css from "./tech/css.png";
@@ -28,7 +31,8 @@ import tailwind from "./tech/tailwind.png";
 import threejs from "./tech/threejs.png";
 
 // Import common assets
-import logo from "./logo.svg";
+// import logo from "./logo.svg";
+import logo from "./logo.jpg";
 import github from "./github.png";
 import menu from "./menu.svg";
 import close from "./close.svg";
@@ -59,4 +63,5 @@ export {
   menu,
   close,
   eduskill,
+  ModelTrainer, QuizBox, QuizBox1,
 };

@@ -63,8 +63,8 @@ const Navbar = () => {
           >
             <img src={logo} alt="logol" className="w-9 h-9 object-contain" />
             <p className="text-white text-[20px] font-bold cursor-pointer flex">
-              ANUSHKA&nbsp;
-              <span className="sm:block hidden">GURAV</span>
+              AISHWARYA&nbsp;
+              <span className="sm:block hidden">ANEKAR</span>
             </p>
           </Link>
           {renderNavLinks(false)}

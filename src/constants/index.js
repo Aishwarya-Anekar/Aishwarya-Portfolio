@@ -17,9 +17,11 @@ import {
   payloadmaster,
   threejs,
   mhft,
-  sketcher,
+  ModelTrainer,
   CompileVortex,
   eduskill,
+  QuizBox,
+  QuizBox1,
 } from "../assets";
 
 export const navLinks = [
@@ -52,23 +54,23 @@ export const technologies = [
   { name: "Tailwind CSS", icon: tailwind },
   { name: "Node JS", icon: nodejs },
   { name: "Three JS", icon: threejs },
-  { name: "git", icon: git },
+  // { name: "git", icon: git },
 ];
 
 export const experiences = [
-  {
-    title: "Summer Internship (2 months)",
-    company_name: "Cisco | Technical Intern I",
-    icon: mathwork,
-    iconBg: "#161329",
-    date: "June 2025 - Aug 2025",
-    points: [
-      "Gained Hands-on Experience in Load Balancing (IOS-XR) - Worked within the Distributed System Engineering team to understand and explore load balancing mechanisms, focusing on performance and scalability in high-throughput router environments.",
-      "Improved Test Stability and Contributed to Production Code - Resolved flaky test cases in Load Balancing General and Hashing Characterization modules by analyzing logs and identifying root causes. Implemented reliable fixes, raised detailed PRs, and ensured smooth integration through testing.",
-    ],
+  // {
+  //   title: "Summer Internship (2 months)",
+  //   company_name: "Cisco | Technical Intern I",
+  //   icon: mathwork,
+  //   iconBg: "#161329",
+  //   date: "June 2025 - Aug 2025",
+  //   points: [
+  //     "Gained Hands-on Experience in Load Balancing (IOS-XR) - Worked within the Distributed System Engineering team to understand and explore load balancing mechanisms, focusing on performance and scalability in high-throughput router environments.",
+  //     "Improved Test Stability and Contributed to Production Code - Resolved flaky test cases in Load Balancing General and Hashing Characterization modules by analyzing logs and identifying root causes. Implemented reliable fixes, raised detailed PRs, and ensured smooth integration through testing.",
+  //   ],
     
     
-  },
+  // },
   {
     title: "Industrial Training in Web",
     company_name: "Happy Visitors Dot Com | MSBTE",
@@ -96,17 +98,17 @@ export const experiences = [
 
 export const projects = [
   {
-    name: "Hostel Allocation",
+    name: "Smart ML Model Trainer",
     description:
-      "A smart Android application designed to simplify key hostel operations — including attendance marking via camera and location, mess allocation, room allotment, announcements, complaint management, and an interactive chatbot system.",
+      "A full-stack machine learning platform with a futuristic, terminal-inspired interface that enables users to upload or fetch datasets, automatically clean data, train supervised and unsupervised models, and compare model performance side-by-side with real-time progress tracking, visual analytics, and downloadable trained models for deployment.",
     tags: [
-      { name: "Firebase", color: "blue-text-gradient" },
-      { name: "Java", color: "green-text-gradient" },
-      { name: "XML", color: "pink-text-gradient" },
-      { name: "OpenCV ", color: "yellow-text-gradient" },
+      { name: "JavaScript", color: "blue-text-gradient" },
+      { name: "Python", color: "green-text-gradient" },
+      { name: "Tailwind CSS", color: "pink-text-gradient" },
+      { name: "FastAPI", color: "yellow-text-gradient" },
     ],
-    image: weatherpedia,
-    source_code_link: "https://github.com/Anushka-Gurav/SY_95_Custom_DataStructure",
+    image: ModelTrainer,
+    source_code_link: "https://github.com/Anushka-Gurav/Tech_Titans_ML_Model_Trainer",
   },
   {
     name: "JeevanJyot (Health Care App)",
@@ -122,15 +124,15 @@ export const projects = [
     source_code_link: "https://github.com/Anushka-Gurav/JeevanJyot",
   },
   {
-    name: "Library Management System",
+    name: "QuizBox (Quiz Application)",
     description:
-      " Developed a Java application using AWT and Swing packages to efficiently manage library records.Integrated MySQL server to store and maintain library data securely.Implemented features for inserting, updating, issuing, and returning book records seamlessly.",
+      " An Android-based Quiz Application with Firebase Authentication that allows users to securely sign up and log in, attempt quizzes in multiple categories, and receive instant score evaluation with a smooth and user-friendly interface.",
     tags: [
-      { name: "SQL", color: "blue-text-gradient" },
-      { name: "AWT & Swing", color: "blue-text-gradient" },
+      { name: "Java", color: "blue-text-gradient" },
+      { name: "Firebase", color: "blue-text-gradient" },
     ],
-    image: payloadmaster,
-    source_code_link: "https://github.com/Anushka-Gurav/Library-System",
+    image: QuizBox1,
+    source_code_link: "https://github.com/Aishwarya-Anekar/DiplomaQuizApp",
   },
   {
     name: "Handwriting Machine",

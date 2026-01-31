@@ -71,9 +71,9 @@ const Contact = () => {
         "template_mf5x3bh",
         {
           from_name: form.name,
-          to_name: "Anushka Gurav",
+          to_name: "Aishwarya Anekar",
           from_email: form.email,
-          to_email: "anushkagurav532@gmail.com",
+          to_email: "aishwaryaanekar15@gmail.com",
           message: form.message,
         },
         "p-gXzzyvEhPaJ0XA-"
@@ -122,7 +122,7 @@ const Contact = () => {
             placeholder="What's your email address?"
             type="email"
           />
-          <a href="https://www.linkedin.com/in/anushka-gurav-39066a314/">LinkedIn</a>
+          <a href="http://www.linkedin.com/in/aishwarya-anekar-9a4030326">LinkedIn</a>
           {emailError && <span className="text-red-500">{emailError}</span>}
 
           <InputField

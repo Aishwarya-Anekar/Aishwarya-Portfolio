@@ -40,7 +40,7 @@ const About = () => {
         variants={fadeIn('', '', 0.1, 1)}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-       Undergraduate Computer Engineer at MKSSS's Cummins College of Engineering for Women, Pune, I am passionate about Data Structures and Algorithms, with a focus on Java. I enjoy tackling complex problems and optimizing code for efficiency. Constantly learning and driven by curiosity, I am eager to apply my skills in real-world projects. Let's connect and collaborate!
+       Pursuing a BTech in Information Technology at Vishwakarma Institute of Information Technology, Pune, I am passionate about Data Structures and Algorithms, with a strong focus on Java. I enjoy solving complex problems and optimizing code for performance and efficiency. Constantly learning and driven by curiosity, I am eager to apply my skills to real-world projects. Let’s connect and collaborate!
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">
