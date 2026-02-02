@@ -46,7 +46,7 @@ mindmap
 
 ## 🚀 Demo
 
-https://anushka-gurav.github.io/Anushka-portfolio/
+[(https://aishwarya-anekar.github.io/Aishwarya-Portfolio/)]
 
 ## 🛠️ Installation
 
